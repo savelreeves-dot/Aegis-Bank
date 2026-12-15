@@ -1,0 +1,50 @@
+
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #07111f;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+input, select {
+  width: 100%;
+  background: #101f31;
+  border: 1px solid #26384d;
+  border-radius: 12px;
+  padding: 13px;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-weight: bold;
+}
+
+.panel {
+  background: #0e1b2b;
+  border: 1px solid #1d3046;
+  border-radius: 20px;
+  padding: 22px;
+}
+
+.primary {
+  background: #16b8d4;
+  color: #03131b;
+}
+
+.secondary {
+  background: #1b2d42;
+  color: white;
+}
+
+.muted {
+  color: #9aadc1;
+}
